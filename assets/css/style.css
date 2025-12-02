@@ -3,6 +3,7 @@
 }
 body {
   font-family: Montserrat, sans-serif;
+  margin: 0;
 }
 a {
   color: inherit;
@@ -11,21 +12,5 @@ a {
 .wrapper {
   background-image: linear-gradient(90deg, white 70px, yellow 70px);
 }
-.menu {
-  display: none;
-}
-@media screen and (min-width: 1200px) {
-  .burger {
-    display: none;
-  }
-  .menu {
-    display: flex;
-    list-style: none;
-    color: black;
-    font-size: 20px;
-    font-weight: 600;
-  }
-  .menu a {
-    padding: 10px;
-  }
-}
+
+
