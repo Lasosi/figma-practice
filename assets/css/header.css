@@ -51,14 +51,14 @@
   font-size: 32px;
   font-family: Roboto, sans-serif;
 }
-.burger:hover{
+.burger:hover {
   background-image: url(./../images/x.png);
- 
 }
-.burher:hover~.menu{
-  display: flex ;
+.burher:hover ~ .menu {
+  display: flex;
 }
-.logo, .burger .lang{
+.logo,
+.burger .lang {
   position: relative;
   z-index: 999;
 }
