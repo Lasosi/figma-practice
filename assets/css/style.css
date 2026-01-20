@@ -17,3 +17,8 @@ a {
   background-image: linear-gradient(90deg, white 70px, yellow 70px);
   margin-bottom: 50px;
 }
+@media screen and (min-width: 1200px) {
+  .wrapper{
+    background-image: linear-gradient(90deg, white 280px, yellow 280px);
+  }
+}

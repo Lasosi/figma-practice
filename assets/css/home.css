@@ -13,7 +13,7 @@ main {
 }
 .content {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
 }
 .more {
   display: block;
@@ -34,12 +34,25 @@ main {
 }
 .big-unicorn {
   display: none;
+  width: 80%;
+}
+main{
+  position: relative;
+}
+.media-icons-main {
+  list-style: none;
+  display: none;
+  padding-left: 0;
+}
+.media-icons-main > li > a {
+  padding: 10px;
+  display: inline-block;
 }
 @media screen and (min-width: 768px) {
   .mobile-unicorn {
     display: none;
   }
-  .flex{
+  .flex {
     display: flex;
   }
   .big-unicorn {
@@ -57,14 +70,35 @@ main {
     margin-left: 30px;
     font-size: 24px;
   }
-  .content{
+  .content {
     flex-direction: row;
   }
-  .text{
+  .text {
     margin-left: 50px;
     width: 460px;
   }
+  .media-icons-main{
+    display: block;
+    position: absolute;
+    top:50%;
+    left: 0px;
+  }
 }
+
 @media screen and (min-width: 1200px) {
-  
+  .big-unicorn{
+    position: absolute;
+    top: 20px;
+    right: 10px;
+    width: 40%;
+  }
+  .title{
+    padding-bottom: 150px;
+  }
+  main{
+    padding-left: 180px;
+  }
+  .media-icons-main{
+    left: 50px;
+  }
 }
